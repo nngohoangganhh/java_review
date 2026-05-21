@@ -5,12 +5,11 @@ import java.util.List;
 
 public class Main {
     public static void main(String[] args) throws Exception {
-        List<BankAcount> acounts = new ArrayList<>();
-        acounts.add(new BankAcount("Hoàng Anh","1234",1000));
-        acounts.add(new BankAcount("Hoàng Anh","5678",10000));
-        BankAcount acount = acounts.get(0);
-        acount.printShow();
-        acount.deposit(500);
-        acount.withDraw(300,"1234");
+
+        BankAcount acount1 = new BankAcount("Hoàng Anh","1234",1000);
+      BankAcount  acount2 = new BankAcount("Hoàng Anh Ngô","5678",10000);
+
+        acount1.tranfer(acount2,300,"1234");
+        acount2.printShow();
     }
 }

@@ -47,7 +47,7 @@ public class BankAcount {
         if (amount <= 0){
             throw new Exception("Số tiền không được âm");
         }else{
-           this.balance= balance+amount;
+           this.balance = balance + amount;
         }
         System.out.println("số tiền đã nạp thành công là :"+this.balance);
     }
@@ -64,6 +64,23 @@ public class BankAcount {
         }
         System.out.println("số tiền đã rút thành công là: "+ this.balance);
     }
+    public void tranfer(BankAcount receiver,double amount,String password) throws  Exception{
+        if(!this.password.equals(password) ){
+            throw new Exception("mật khẩu đã bị sai");
+        }
+        if(amount <= 0 ){
+            throw new Exception("số tiền không dược âm");
+        } else if (amount > balance){
+            throw new Exception("rút tiền không hợp lệ");
+        }else {
+
+            balance-=amount;
+            receiver.balance+=amount;
+        }
+        System.out.println("chuyển tien thanh cong ");
+
+    }
+
     public void printShow(){
         System.out.println("Tên: "+ getOwnerName() + " Số dư: "+ getBalance() );
     }
