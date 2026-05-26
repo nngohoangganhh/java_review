@@ -7,12 +7,12 @@ public class  Main {
     public static void main(String[] args) {
         try {
             Order order = new Order("Hoàng Anh");
-            order.addItem(new FoodItem("Pizza", 10000, 3));
-            order.addItem(new FoodItem("pizza", 10000, 5));
-            order.addItem(new FoodItem("Thịt chó",10000,7));
-            order.addItem(new FoodItem("Thịt mèo",10000,7));
-            order.addItem(new FoodItem("Thịt chó",10000,7));
-            order.addItem(new FoodItem("Thịt chó",10000,7));
+            order.addItem(new FoodItem("Pizza ", 10000, 3));
+            order.addItem(new FoodItem("pizza ", 10000, 5));
+            order.addItem(new FoodItem("Thịt lợn ",10000,7));
+            order.addItem(new FoodItem("Thịt gà ",10000,7));
+            order.addItem(new FoodItem("Thịt lợn ",10000,7));
+            order.addItem(new FoodItem("Thịt lợn ",10000,7));
             order.showOrder();
             order.removeItem("Thịt mèo");
             System.out.println("--------XÁC NHẬN ĐƠN-----------");
